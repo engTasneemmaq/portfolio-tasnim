@@ -209,11 +209,11 @@
                 <span class="proj-cat mono">LLM Red-Teaming</span>
               </div>
               <h3>LLM Evaluation &amp; Red-Team Lab</h3>
-              <p>Repeatable English and Arabic evaluation suite testing factuality, instruction following, structured output compliance, and adversarial robustness with automated CI reporting.</p>
+              <p>Repeatable English and Arabic evaluation suite testing factuality, instruction following, structured JSON compliance, and adversarial robustness with execution tracing, judge calibration, and CI gating.</p>
               <ul class="proj-highlights">
-                <li>Bilingual (English &amp; Arabic) test matrices with deterministic schema assertions</li>
-                <li>Automated JSON and HTML reports tracking pass rates, latency, and estimated token cost</li>
-                <li>Containerized pytest runner ready for GitHub Actions CI gates</li>
+                <li>Structured <code>traces.jsonl</code> logging with p50/p95 latency, token cost, and span timings</li>
+                <li>Judge-vs-human calibration (Agreement %, Cohen's Kappa, F1) and disagreement audits</li>
+                <li>Automated baseline-vs-candidate CI regression gate running in GitHub Actions</li>
               </ul>
               <div class="tags mono">
                 <span class="tag">Python</span><span class="tag">pytest</span><span class="tag">Docker</span><span class="tag">CI/CD</span>

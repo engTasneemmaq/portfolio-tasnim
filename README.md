@@ -3,8 +3,8 @@
 Static, zero-dependency, responsive engineering portfolio showcasing Software & AI Engineering, LLM Evaluation Harnesses, Hybrid RAG systems, and Graduate ML Research.
 
 ## Deploy to Vercel (Fastest)
-1. Push this folder to your GitHub portfolio repository (or replace the files in your existing `portfolio-tasneem-new` repo).
-2. Vercel detects the push automatically and deploys with **Framework Preset: Other** (no build command needed, output directory `.`).
+1. Push changes to `https://github.com/engTasneemmaq/portfolio-tasnim` (`main` branch).
+2. Vercel detects the push automatically and deploys the static site with zero build step.
 
 ## Update CVs Later
 Replace the PDF files in `assets/cv/`:

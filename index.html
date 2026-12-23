@@ -173,7 +173,7 @@
         </div>
 
         <div class="filters" role="group" aria-label="Filter projects by category">
-          <button class="filter-btn active" data-filter="all" type="button">All Projects (5)</button>
+          <button class="filter-btn active" data-filter="all" type="button">All Projects (6)</button>
           <button class="filter-btn" data-filter="eval" type="button">AI Evaluation</button>
           <button class="filter-btn" data-filter="rag" type="button">RAG &amp; Applied ML</button>
           <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack</button>
@@ -200,6 +200,27 @@
             <div class="proj-actions">
               <a class="btn btn-primary btn-sm" href="https://evalgate.onrender.com/" target="_blank" rel="noopener noreferrer">Open Live Demo</a>
               <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/evalgate" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-cat="eval rag">
+            <div>
+              <div class="proj-top">
+                <span class="proj-cat mono">Agent Sandbox · MCP</span>
+              </div>
+              <h3>Agent Sandbox &amp; Trajectory Evaluator</h3>
+              <p>FastAPI runtime for executing multi-step tool-calling AI agents under read-only SQL, tenant scoping, PII redaction, and loop circuit-breaker guardrails with CI trajectory verification.</p>
+              <ul class="proj-highlights">
+                <li>SQLite <code>mode=ro</code> sandbox blocking SQL injection, write queries, and secret tables</li>
+                <li>MCP-compatible tool schemas with automatic PII/token redaction and loop protection</li>
+                <li>Bilingual EN/AR trajectory verifier emitting <code>trajectories.jsonl</code> in GitHub Actions</li>
+              </ul>
+              <div class="tags mono">
+                <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">MCP</span><span class="tag">SQLite</span><span class="tag">Docker</span>
+              </div>
+            </div>
+            <div class="proj-actions">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/agent-sandbox-eval" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
             </div>
           </article>
 
@@ -342,6 +363,9 @@
                 <strong class="mono">0.334</strong>
                 <span>Test PR AUC (paired bootstrap validated vs 0.186 base)</span>
               </div>
+            </div>
+            <div class="proj-actions" style="margin-top:16px;">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/medical-noshow-leakage-audit" target="_blank" rel="noopener noreferrer">View Research Repo &amp; Notebook</a>
             </div>
           </article>
 

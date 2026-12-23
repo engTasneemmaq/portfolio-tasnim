@@ -1,608 +1,571 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tasnim Ali Makableh | Software &amp; AI Evaluation Engineer</title>
+  <meta name="description" content="Portfolio of Tasnim Ali Makableh, Software & AI Engineer specializing in LLM evaluation harnesses, RAG pipelines, Python, TypeScript, Go, and Docker." />
+  <meta property="og:title" content="Tasnim Ali Makableh | Software & AI Evaluation Engineer" />
+  <meta property="og:description" content="Building reliable RAG systems, full-stack applications, and offline verification harnesses for coding agents." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-  <head>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-badge mono">TM</span>
+        <span>Tasnim Makableh</span>
+      </a>
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <link href="https://fonts.googleapis.com/css?family=Raleway:100,300,400,500,700,900" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/21c3e82c2e.js" crossorigin="anonymous"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+      <ul class="nav-links">
+        <li><a href="#pillars">Focus</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#research">ML Research</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
-    <title>Tasneem Ali Maq</title>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
 
+        <div class="cv-dropdown">
+          <button class="btn btn-primary btn-sm" id="cvMenuBtn" type="button" aria-expanded="false">
+            Download CV
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="cv-menu" id="cvMenu" role="menu">
+            <a href="./assets/cv/Tasnim_Makableh_CV_AI_Evaluation.pdf" download role="menuitem">
+              <span class="cv-item-title">AI Evaluation &amp; Benchmarks CV</span>
+              <span class="cv-item-sub">LLM eval, Docker harnesses, rubrics (PDF)</span>
+            </a>
+            <a href="./assets/cv/Tasnim_Makableh_CV_Software_AI_Engineer.pdf" download role="menuitem">
+              <span class="cv-item-title">Software &amp; AI Engineer CV</span>
+              <span class="cv-item-sub">Python, TypeScript, Go, RAG &amp; Full-Stack (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
 
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Open to Remote Roles · AI Engineering &amp; Evaluation
+          </div>
+          <h1>
+            Software &amp; AI Engineer<br />
+            <span class="gradient-text">Built for Reliability.</span>
+          </h1>
+          <p class="hero-lead">
+            I design production Python, TypeScript, and Go systems, build hybrid RAG pipelines, and engineer offline verification harnesses that rigorously evaluate frontier coding agents. Currently completing an M.Sc. in Intelligent Systems Engineering at PSUT.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-secondary" href="https://github.com/engTasneemmaq" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/tasneem-maqableh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-secondary" href="#contact">Contact</a>
+          </div>
 
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
-
-    <link rel="stylesheet" type="text/css" href="css/font-awesome.css">
-
-    <link rel="stylesheet" type="text/css" href="css/fullpage.min.css">
-
-    <link rel="stylesheet" type="text/css" href="css/owl.carousel.css">
-
-    <link rel="stylesheet" href="css/animate.css">
-
-    <link rel="stylesheet" href="css/templatemo-style.css">
-
-    <link rel="stylesheet" href="css/responsive.css">
-
-    </head>
-    
-    <body>
-    
-    <div id="video">
-        <div class="preloader">
-            <div class="preloader-bounce">
-                <span></span>
-                <span></span>
-                <span></span>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">5+ yrs</div>
+              <div class="metric-lbl">Software &amp; AI Engineering</div>
             </div>
+            <div>
+              <div class="metric-val">100%</div>
+              <div class="metric-lbl">Judge-to-Expert Alignment</div>
+            </div>
+            <div>
+              <div class="metric-val">M.Sc.</div>
+              <div class="metric-lbl">Intelligent Systems (PSUT)</div>
+            </div>
+          </div>
         </div>
 
-        <header id="header">
-            <div class="container-fluid">
-                <div class="navbar">
-                    <a href="#" id="logo" title="Elegance by TemplateMo">
-                       Tasneem Maq
-                    </a>
-                    <div class="navigation-row">
-                        <nav id="navigation">
-                            <button type="button" class="navbar-toggle"> <i class="fa fa-bars"></i> </button>
-                            <div class="nav-box navbar-collapse">
-                                <ul class="navigation-menu nav navbar-nav navbars" id="nav">
-                                    <li data-menuanchor="slide01" class="active"><a href="#slide01">Home</a></li>
-                                    <li data-menuanchor="slide02"><a href="#slide02">About Me</a></li>
-                                    <li data-menuanchor="slide03"><a href="#slide03">Services</a></li>
-                                    <li data-menuanchor="slide04"><a href="#slide04">My Skills</a></li>
-                                    <li data-menuanchor="slide05"><a href="#slide05">My Work</a></li>
-                                    <li data-menuanchor="slide06"><a href="#slide06">Inspirations</a></li>
-                                    <li data-menuanchor="slide07"><a href="#slide07">Contact Me</a></li>
-                                </ul>
-                            </div>
-                        </nav>
-                    </div>
-                </div>
+        <!-- Interactive Verification Console -->
+        <div class="console-card" aria-label="Interactive Engineering Evaluation Inspector">
+          <div class="console-top">
+            <div class="console-dots">
+              <span class="dot-r"></span>
+              <span class="dot-y"></span>
+              <span class="dot-g"></span>
             </div>
-        </header>
+            <div class="console-title mono">tasnim-eval-inspector :: offline-sandbox</div>
+          </div>
+          <div class="console-tabs" role="tablist">
+            <button class="console-tab mono active" data-tab="eval" role="tab">01. Agent Harness</button>
+            <button class="console-tab mono" data-tab="rag" role="tab">02. Hybrid RAG</button>
+            <button class="console-tab mono" data-tab="ml" role="tab">03. Leakage Audit</button>
+          </div>
+          <div class="console-body mono" id="consoleBody"></div>
+          <div class="console-footer mono">
+            <span id="consoleStatus" class="c-ok">STATUS: VERIFIED (no-network)</span>
+            <button class="run-btn mono" id="rerunBtn" type="button">Re-run Check</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <video autoplay muted loop id="myVideo">
-          <source src="images/video-bg.mp4">
-        </video>
-
-        <div id="fullpage" class="fullpage-default">
-
-            <div class="section animated-row" data-section="slide01">
-                <div class="section-inner">
-                    <div class="welcome-box">
-                        <span class="welcome-first animate" data-animate="fadeInUp">Hello, I'm a</span>
-                        <h1 class="welcome-title animate" data-animate="fadeInUp">Prompt AI Engineer <br></h1>
-                        <p class="animate" data-animate="fadeInUp">I find elegant solutions for your challenging business problems.</p>
-                        <div class="scroll-down next-section animate data-animate="fadeInUp><img src="images/mouse-scroll.png" alt=""><span>Scroll Down</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="section animated-row" data-section="slide02">
-                <div class="section-inner">
-                    <div class="about-section">
-                        <div class="row justify-content-center">
-                            <div class="col-lg-8 wide-col-laptop">
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <div clas
-                                        s="about-contentbox">
-                                            <div class="animate" data-animate="fadeInUp">
-                                                <span>About Me</span>
-                                                <h2>Who am i?</h2>
-                                                <p>I’m Tasneem Maqableh, an AI Engineer from Jordan with a Bachelor’s in Communications and Software Engineering. Skilled in AI, full-stack development, and languages like JavaScript and Python, I’m dedicated to delivering impactful, tech-driven solutions.</p>
-                                            </div>
-                                            
-                                            <div class="facts-list owl-carousel">
-                                                <div class="item animate" data-animate="fadeInUp">
-                                                    <div class="counter-box">
-                                                        <i class="fa fa-graduation-cap counter-icon" aria-hidden="true"></i><span class="count-number"></span> Bachelor's degree in Communications and Software Engineering
-                                                    </div>
-                                                </div>
-                                                <div class="item animate" data-animate="fadeInUp">
-                                                    <div class="counter-box">
-                                                        <i class="fa fa-briefcase" aria-hidden="true"></i><span class="count-number"></span>Prompt AI Engineer - Menadevs
-
-                                                    </div>
-                                                </div>
-                                                <div class="item animate" data-animate="fadeInUp">
-                                                    <div class="counter-box">
-                                                        <i class="fa fa-trophy counter-icon" aria-hidden="true"></i><span class="count-number"></span> Courses  [Introduction to Data Analytics, Python for Data Science, AI & Development, Full-stack JavaScript Developer, Oracle Developer, CCNA, ICDL, Computer Maintenace]
-
-                                                    </div>
-                                                </div>
-                                               
-                                        
-                                            
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <figure class="about-img animate" data-animate="fadeInUp">
-                                            <img src="images/toto.JPG" class="rounded" alt="" style="width: 50%; height: auto; object-fit: cover;">
-                                          </figure>                                         
-                                          <a href="images/Tasneem Ali-cv.pdf"><i class="fa fa-arrow-down" aria-hidden="true"></i>  Download Resume</a>
-                                        
-                                    </div>
-                                    
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="section animated-row" data-section="slide03">
-                <div class="section-inner">
-                    <div class="row justify-content-center">
-                        <div class="col-md-8 wide-col-laptop">
-                            <div class="title-block animate" data-animate="fadeInUp">
-                                <span>Services</span>
-                                <h2>What I Do?</h2>
-                            </div>
-                            <div class="services-section">
-                                <div class="services-list owl-carousel">
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="service-box">
-                                            <span class="service-icon"><i class="fa fa-brain" aria-hidden="true"></i> 
-                                            </i></span>
-                                            <h3>Prompt AI Engineering</h3>
-                                            <p> 
-                                                As an AI Engineer, I develop and deploy AI models, focusing on data analysis, model design, testing, and integration. I focus on optimizing performance, maintaining security, and adhering to ethical standards.</p>
-                                        </div>
-                                    </div>
-                                  
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="service-box">
-                                            <span class="service-icon"><i class="fa fa-html5" aria-hidden="true"></i> <i class="fa fa-css3" aria-hidden="true"></i></span>
-                                            <h3>Front-end Development & Back-end Development</h3>
-                                            <p>create the user interface and user experience of websites and web applications using technologies like HTML, CSS, JavaScript, Python and Java. develop server-side logic and APIs using languages such as JavaScript (Node.js)</p>
-                                        </div>
-                                    </div>
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="service-box">
-                                            <span class="service-icon"><i class="fa fa-database" aria-hidden="true"></i></span>
-                                            <h3>Database Management</h3>
-                                            <p>I can Design & manage Database, Database management platforms and technologies , Include both relational databases ( MySQL, PostgreSQL, SQL Server, and Oracle DBMS) </p>
-                                        </div>
-                                    </div>
-                                  
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="service-box">
-                                            <span class="service-icon"><i class="fa fa-server" aria-hidden="true"></i></span>
-                                            <h3>Server Management</h3>
-                                            <p>Understand how to deploy and manage web applications on various platforms, such as AWS, Vercal, Netlify, and Heroku.<p>
-                                        </div>
-                                    </div>
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="service-box">
-                                            <span class="service-icon"><i class="fa fa-github" aria-hidden="true"></i> <i class="fa fa-gitlab" aria-hidden="true"></i></span>
-                                            <h3>Version Control</h3>
-                                            <p>Proficiency with version control systems like Git , Github.</p>
-                                        </div>
-                                    </div>
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="service-box">
-                                            <span class="service-icon"><i class="fa fa-laptop" aria-hidden="true"></i>
-                                                <i class="fa fa-users" aria-hidden="true"></i> 
-                                            </span>
-                                            <h3>Technical Support</h3>
-                                            <p>Troubleshooting Issues, Customer Assistance, Remote Assistance, Phone and Email Support, Software Updates, Training and Education, Time Management.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="section animated-row" data-section="slide04">
-                <div class="section-inner">
-                    <div class="row justify-content-center">
-                        <div class="col-md-8 wide-col-laptop">
-                            <div class="title-block animate" data-animate="fadeInUp">
-                                <span>My Skills</span>
-                                <h2>What i’m good?</h2>
-                            </div>
-                            <div class="skills-row animate" data-animate="fadeInDown">
-                                <div class="row">
-                                    <div class="col-md-8 offset-md-2">   
-                                        <div class="skill-item">
-                                            <h6>HTML5 & CSS3</h6>
-                                            <div class="skill-bar">
-                                                <span>90%</span>
-                                                <div class="filled-bar"></div>
-                                            </div>          
-                                        </div>
-                                        <div class="skill-item">
-                                            <h6>Python</h6>
-                                            <div class="skill-bar">
-                                                <span>90%</span>
-                                                <div class="filled-bar-2"></div>
-                                            </div>          
-                                        </div>
-                                        <div class="skill-item">
-                                            <h6>Javascript</h6>
-                                            <div class="skill-bar">
-                                                <span>85%</span>
-                                                <div class="filled-bar-2"></div>
-                                            </div>          
-                                        </div>
-                                        <div class="skill-item">
-                                            <h6>React</h6>
-                                            <div class="skill-bar">
-                                                <span>85%</span>
-                                                <div class="filled-bar"></div>
-                                            </div>          
-                                        </div>
-                                        <div class="skill-item last-skill">
-                                            <h6>C++</h6>
-                                            <div class="skill-bar">
-                                                <span>90%</span>
-                                                <div class="filled-bar-2"></div>
-                                            </div>          
-                                        </div>     
-                                        
-                                        <div class="skill-item last-skill">
-                                            <h6>C#</h6>
-                                            <div class="skill-bar">
-                                                <span>70%</span>
-                                                <div class="filled-bar-2"></div>
-                                            </div>          
-                                        </div> 
-
-                                        <div class="skill-item last-skill">
-                                            <h6>Java</h6>
-                                            <div class="skill-bar">
-                                                <span>90%</span>
-                                                <div class="filled-bar-2"></div>
-                                            </div>          
-                                        </div> 
-
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-<!-- my work -->
-             <div class="section animated-row" data-section="slide06">
-                <div class="section-inner">
-                    <div class="row justify-content-center">
-                        <div class="col-md-8 wide-col-laptop">
-                            <div class="title-block animate" data-animate="fadeInUp">
-                                <span>My Work</span>
-                                <h2>what i’ve done?</h2>
-                            </div>
-                            <div class="gallery-section">
-                                <div class="gallery-list owl-carousel">
-                     
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/My-shop.png" alt="ASAC">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                            <a href="asac-project-p35qbo974-engtasneemmaq.vercel.app" style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">My-Shop React js</a>
-                                            <p>This project was bootstrapped with React, there is github repo for more details <a href="https://github.com/engTasneemmaq/ASAC-Project" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-                                        </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/ecommerce-html-css.png" alt="ecommerce-html-css">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                            <a href="https://wonderful-centaur-cd5745.netlify.app/" style="color: black;  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight:bolder;">Ecommerce-html-css</a>
-                                            <p>This project was bootstrapped with React, there is github repo for more details <a href="https://github.com/engTasneemmaq/Ecommerce-html-css" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-                                        </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/ToDo-App.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://scintillating-marzipan-58c8ad.netlify.app/"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">ToDo App</a>
-                                              <p>This project was bootstrapped with React, there is github repo for more details <a href="https://github.com/engTasneemmaq/todo-app" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/chat app.png" alt="ASAC">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                            <a href="https://632ac163fc296b3b252f0614--stalwart-puppy-9678a1.netlify.app/" style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">Chat App</a>
-                                            <p>This project was bootstrapped with React, there is github repo for more details <a href="https://github.com/engTasneemmaq/chat-app-project" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-                                        </div>
-                                        </div>
-                                    </div>
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/cukur- backend.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://github.com/engTasneemmaq/cukur-shop-backend"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">cukur-shop-backend</a>
-                                              <p>This project was bootstrapped with node js, there is github repo for more details <a href="https://github.com/engTasneemmaq/cukur-shop-backend" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/cukur.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://alqudscollege-my.sharepoint.com/personal/t_makableh_ltuc_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Ft%5Fmakableh%5Fltuc%5Fcom%2FDocuments%2FMicrosoft%20Teams%20Chat%20Files%2Fcukur%2Ddeploy%20%282%29%2Eavi&nav=eyJwbGF5YmFja09wdGlvbnMiOnsic3RhcnRUaW1lSW5TZWNvbmRzIjoyLjIyODM0OX19&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">cukur-shop-frontend</a>
-                              
-                                              <p>This project was bootstrapped with React, there is github repo for more details <a href="https://github.com/engTasneemmaq/cukur-shop-frontend" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/port.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://engtasneemmaq.github.io/tasneem-portfolio/"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">Portfolio-Pure HTML & CSS</a>
-                              
-                                              <p>This project was bootstrapped with HTM & CSS, there is github repo for more details <a href="https://github.com/engTasneemmaq/tasneem-portfolio" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/tasneem store.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://631efcd8aef380775ab19b1e--precious-figolla-ebec34.netlify.app/"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">Tasneem-Store</a>
-                              
-                                              <p>A React Js e-commerce website. It includes two pages, the homepage to display the list of products and page 2 to display the details of the selected product, there is github repo for more details <a href="https://github.com/engTasneemmaq/storeFrontEnd" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/memory game.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://covid19-frontend-uqc2.vercel.app/"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">Memory Game</a>
-                              
-                                              <p>This project was bootstrapped with React, there is github repo for more details <a href="https://github.com/engTasneemmaq/memory-game#memory-game" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/portfolio.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://tasneem-portfolio.netlify.app/"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">Portfolio</a>
-                              
-                                              <p>This project was bootstrapped with React, there is github repo for more details <a href="https://github.com/engTasneemmaq/my-portfolio" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/todo2.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://todo-project-one-pi.vercel.app/"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">Task</a>
-                              
-                                              <p>This project was bootstrapped with HTML5, CSS3, and Javascript, there is github repo for more details <a href="https://github.com/engTasneemmaq/todo-project" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="item animate" data-animate="fadeInUp">
-                                        <div class="portfolio-item">
-                                            <div class="thumb">
-                                                <img src="./images/managment.png" alt="todo app">
-                                            </div>
-                                            <div class="thumb-inner animate" data-animate="fadeInUp">
-                                              <a href="https://hr-management-system-one.vercel.app/"  style="color: black; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-style: oblique; font-weight: bolder;">HR-management-system</a>
-                              
-                                              <p>This project was bootstrapped with HTML5, CSS3, and Javascript, there is github repo for more details <a href="https://github.com/engTasneemmaq/HR-management-system" style="color: black;"><i class="fa fa-github" aria-hidden="true"></i></a></p>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-
-
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div> 
-
-
-
-
-            <div class="section animated-row" data-section="slide05">
-                <div class="section-inner">
-                    <div class="row justify-content-center">
-                        <div class="col-md-8 wide-col-laptop">
-                            <div class="title-block animate" data-animate="fadeInUp">
-                                <span></span>
-                                <h2>i'm Inspired by</h2>
-                            </div>
-                            <div class="col-md-8 offset-md-2">
-                                <div class="testimonials-section">
-                                    <div class="testimonials-slider owl-carousel">
-                                        <div class="item animate" data-animate="fadeInUp">
-                                            <div class="testimonial-item">
-                                                <div class="client-row">
-                                                    <img src="images/tomas.jpg" class="rounded-circle" alt="profile 1">
-                                                </div>
-                                                <div class="testimonial-content">
-                                                    <h4></h4>
-                                                    <p>“I initially believed in luck, and I believe that when I worked hard, I gained a great deal of it.”</p>
-                                                    <span>Thomas Jefferson</span>
-                                                </div>                                           
-                                            </div>
-                                        </div>
-                                        <div class="item animate" data-animate="fadeInUp">
-                                            <div class="testimonial-item">
-                                                <div class="client-row">
-                                                    <img src="images/david.jpg" class="rounded-circle" alt="profile 2">
-                                                </div>
-                                                <div class="testimonial-content">
-                                                    <h4></h4>
-                                                    <p>“Don't be afraid to take big, sweeping steps. You can't cross a chasm in two small jumps.”</p>
-                                                    <span>David Lloyd George</span>
-                                                </div>                                           
-                                            </div>
-                                        </div>
-                                        <div class="item animate" data-animate="fadeInUp">
-                                            <div class="testimonial-item">
-                                                <div class="client-row">
-                                                    <img src="images/salman.png" class="rounded-circle" alt="profile 3">
-                                                </div>
-                                                <div class="testimonial-content">
-                                                    <h4></h4>
-                                                    <p>"You will not be a scholar until you are educated, and you will not be a scholar until you are a worker of it."</p>
-                                                    <span>Salman alfarisy</span>
-                                                </div>                                           
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="section animated-row" data-section="slide06">
-                <div class="section-inner">
-                    <div class="row justify-content-center">
-                        <div class="col-md-7 wide-col-laptop">
-                            <div class="title-block animate" data-animate="fadeInUp">
-                                <span>Contact</span>
-                                <h2>Get In Touch!</h2>
-                            </div>
-
-                    
-                            <div class="contact-section">
-                                <div class="row">
-                                    <div class="col-md-6 animate" data-animate="fadeInUp">
-                                        <div class="contact-box">
-                                            <div class="contact-row">
-                                                <i class="fa fa-map-marker"></i>Amman, Jordan
-                                            </div>
-                                            <div class="contact-row">
-                                                <i class="fa fa-phone"></i>+962792934412
-                                            </div>
-                                            <div class="contact-row">
-                                                <i class="fa fa-envelope"></i>tasneemmaq89@gmail.com
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6 animate" data-animate="fadeInUp">
-                                        <form id="ajax-contact" action="https://formspree.io/f/moqobree" method="POST" >
-                                            <div class="input-field">
-                                                <input type="text" class="form-control" name="name" id="name" required placeholder="Name">
-                                
-                                                
-                                            </div>
-                                            <div class="input-field">
-                                                <input type="email" class="form-control" name="email" id="email" required placeholder="Email">
-                        
-                                              
-                                            </div>
-                                            <div class="input-field">
-                                                <textarea class="form-control" name="message" id="message" required placeholder="Message"></textarea>
-                                            
-                                            </div>
-                                            <button id="submit" class="btn" type="submit">Submit</button>
-                                        </form>
-                                        
-                                    </div>
-                                    
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Core Pillars -->
+    <section id="pillars">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker mono">Engineering Focus</div>
+          <h2 class="sec-title">Where Software Engineering Meets AI Evaluation</h2>
+          <p class="sec-sub">Three core areas I deliver end to end across backend engineering, applied AI, and rigorous model verification.</p>
         </div>
 
-        <div id="social-icons">
-            <div class="text-right">
-                <ul class="social-icons">
-                    <li><a href="https://www.linkedin.com/in/tasneem-maqableh/" title="Linkedin" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-                    <li><a href="https://github.com/engTasneemmaq" title="github" target="_blank"><i class="fa fa-github" ></i></a></li>
-                    <li><a href="https://web.whatsapp.com/" title="whatsapp" target="_blank"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
-                    <li><a href="https://app.slack.com/client/T06397UEYKX/D0635G1EX9U" title="slack" target="_blank"><i class="fa fa-slack" aria-hidden="true"></i></a></li>
-                </ul>
-            </div>
+        <div class="pillars-grid">
+          <article class="card">
+            <div class="pillar-icon mono">{ }</div>
+            <h3>Agent &amp; LLM Evaluation Harnesses</h3>
+            <p>Authoring multi-hour coding benchmarks, isolated two-container offline Docker verifiers, deterministic plus continuous partial scoring, anti-reward-hacking gates, and trajectory audits.</p>
+          </article>
+
+          <article class="card">
+            <div class="pillar-icon mono">RAG</div>
+            <h3>Production AI &amp; Retrieval Systems</h3>
+            <p>Engineering FastAPI services combining BM25 and dense vector search (Pinecone, ChromaDB) with Reciprocal Rank Fusion, grounded citations, and CI retrieval regression checks.</p>
+          </article>
+
+          <article class="card">
+            <div class="pillar-icon mono">SYS</div>
+            <h3>Full-Stack &amp; Backend Engineering</h3>
+            <p>Building maintainable web platforms and APIs in Python, TypeScript, React, Next.js, Go, and NestJS backed by PostgreSQL, Docker Compose, automated test suites, and GitHub Actions.</p>
+          </article>
         </div>
-    </div>  
+      </div>
+    </section>
 
+    <!-- Selected Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker mono">Selected Work</div>
+          <h2 class="sec-title">Featured Engineering Projects</h2>
+          <p class="sec-sub">Production-minded repositories spanning AI release gates, bilingual LLM red-teaming, hybrid RAG, and full-stack ML platforms.</p>
+        </div>
 
-    <script src="js/jquery.js"></script>
+        <div class="filters" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All Projects (5)</button>
+          <button class="filter-btn" data-filter="eval" type="button">AI Evaluation</button>
+          <button class="filter-btn" data-filter="rag" type="button">RAG &amp; Applied ML</button>
+          <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack</button>
+        </div>
 
-    <script src="js/bootstrap.min.js"></script>
+        <div class="projects-grid" id="projectsGrid">
+          <article class="card project-card" data-cat="eval fullstack">
+            <div>
+              <div class="proj-top">
+                <span class="proj-cat mono">AI Evaluation</span>
+                <span class="proj-live mono">Live Demo</span>
+              </div>
+              <h3>EvalGate: AI Release Gate &amp; Regression Comparator</h3>
+              <p>Release-gating platform that compares baseline and candidate AI outputs, flags quality regressions with deterministic rules, and exports structured reviewer decisions as JSON.</p>
+              <ul class="proj-highlights">
+                <li>Deterministic pass/fail gate engine written in Go with PostgreSQL persistence</li>
+                <li>Side-by-side candidate diff UI in React with audit-ready JSON export</li>
+                <li>Containerized deployment with reproducible local and cloud setup</li>
+              </ul>
+              <div class="tags mono">
+                <span class="tag">Go</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span>
+              </div>
+            </div>
+            <div class="proj-actions">
+              <a class="btn btn-primary btn-sm" href="https://evalgate.onrender.com/" target="_blank" rel="noopener noreferrer">Open Live Demo</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/evalgate" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            </div>
+          </article>
 
-    <script src="js/fullpage.min.js"></script>
+          <article class="card project-card" data-cat="eval">
+            <div>
+              <div class="proj-top">
+                <span class="proj-cat mono">LLM Red-Teaming</span>
+              </div>
+              <h3>LLM Evaluation &amp; Red-Team Lab</h3>
+              <p>Repeatable English and Arabic evaluation suite testing factuality, instruction following, structured output compliance, and adversarial robustness with automated CI reporting.</p>
+              <ul class="proj-highlights">
+                <li>Bilingual (English &amp; Arabic) test matrices with deterministic schema assertions</li>
+                <li>Automated JSON and HTML reports tracking pass rates, latency, and estimated token cost</li>
+                <li>Containerized pytest runner ready for GitHub Actions CI gates</li>
+              </ul>
+              <div class="tags mono">
+                <span class="tag">Python</span><span class="tag">pytest</span><span class="tag">Docker</span><span class="tag">CI/CD</span>
+              </div>
+            </div>
+            <div class="proj-actions">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/llm-evaluation-red-team-lab" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            </div>
+          </article>
 
-    <script src="js/scrolloverflow.js"></script>
+          <article class="card project-card" data-cat="rag eval">
+            <div>
+              <div class="proj-top">
+                <span class="proj-cat mono">Hybrid RAG</span>
+              </div>
+              <h3>Hybrid RAG Knowledge Assistant</h3>
+              <p>Grounded question-answering service fusing BM25 lexical retrieval with dense vector search via Reciprocal Rank Fusion, paired with automated retrieval quality benchmarks.</p>
+              <ul class="proj-highlights">
+                <li>Hybrid BM25 + semantic embeddings merged via Reciprocal Rank Fusion (RRF)</li>
+                <li>Inline source citations and automated retrieval evaluation metrics</li>
+                <li>FastAPI backend tested continuously in GitHub Actions with Docker</li>
+              </ul>
+              <div class="tags mono">
+                <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">BM25</span><span class="tag">Docker</span><span class="tag">pytest</span>
+              </div>
+            </div>
+            <div class="proj-actions">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/hybrid-rag-knowledge-assistant" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            </div>
+          </article>
 
-    <script src="js/owl.carousel.min.js"></script>
+          <article class="card project-card" data-cat="rag fullstack">
+            <div>
+              <div class="proj-top">
+                <span class="proj-cat mono">Applied ML · Full-Stack</span>
+              </div>
+              <h3>QueuePilot: Human-in-the-Loop Ticket Classifier</h3>
+              <p>Support ticket triage platform powered by multinomial Naive Bayes that automatically defers low-confidence predictions to human reviewers and stores feedback for model improvement.</p>
+              <ul class="proj-highlights">
+                <li>Confidence-threshold deferral workflow separating auto-routing from manual review</li>
+                <li>Human correction persistence in SQLite with held-out evaluation benchmarks</li>
+                <li>Next.js + TypeScript frontend, Python ML API, smoke tests, and CI</li>
+              </ul>
+              <div class="tags mono">
+                <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Docker</span>
+              </div>
+            </div>
+            <div class="proj-actions">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/queuepilot" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            </div>
+          </article>
 
-    <script src="js/jquery.inview.min.js"></script>
+          <article class="card project-card" data-cat="fullstack">
+            <div>
+              <div class="proj-top">
+                <span class="proj-cat mono">Full-Stack</span>
+              </div>
+              <h3>Bounty Board: Milestone &amp; Application Platform</h3>
+              <p>Full-stack milestone and application tracking dashboard built for structured contributor workflows, secure JWT authentication, notifications, and Swagger-documented APIs.</p>
+              <ul class="proj-highlights">
+                <li>NestJS + TypeScript REST API with Swagger docs and Jest test coverage</li>
+                <li>React frontend with real-time milestone tracking and notification state</li>
+                <li>Multi-service Docker Compose stack with PostgreSQL</li>
+              </ul>
+              <div class="tags mono">
+                <span class="tag">React</span><span class="tag">NestJS</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Docker Compose</span>
+              </div>
+            </div>
+            <div class="proj-actions">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/bounty_board" target="_blank" rel="noopener noreferrer">Frontend Repo</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/engTasneemmaq/bounty_board_backend" target="_blank" rel="noopener noreferrer">Backend Repo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <script src="js/form.js"></script>
+    <!-- Graduate ML Research -->
+    <section id="research">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker mono">Graduate Research · PSUT</div>
+          <h2 class="sec-title">Applied Machine Learning &amp; Experimental Rigor</h2>
+          <p class="sec-sub">Graduate research emphasizing leakage-free evaluation, temporal splits, and reproducible statistical benchmarking.</p>
+        </div>
 
-    <script src="js/custom.js"></script>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+        <div class="research-grid">
+          <article class="card">
+            <div class="proj-top">
+              <span class="proj-cat mono">M.Sc. Research Paper</span>
+              <span class="mono" style="font-size:0.78rem; color:var(--text-muted);">110,527 records · 128 configs</span>
+            </div>
+            <h3>Predicting Missed Medical Appointments with Machine Learning</h3>
+            <p>Benchmarked 4 model families (Logistic Regression, Decision Tree, Random Forest, Gradient Boosting) across 4 feature groups and 4 imbalance strategies (including SMOTE and class weights) using strict chronological splits and booking-time leakage audits.</p>
 
-    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.js"></script>
-    <script src="js/formv.js"></script>
-    
-  </body>
+            <div class="chart-box">
+              <div class="chart-row">
+                <div class="chart-label mono">
+                  <span>Waiting Time Baseline (Time Split)</span>
+                  <span>ROC AUC: 0.690 · PR AUC: 0.278</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill bar-cyan" style="width: 69%"></div></div>
+              </div>
+              <div class="chart-row">
+                <div class="chart-label mono">
+                  <span>Gradient Boosting + History (Strict Time Split)</span>
+                  <span>ROC AUC: 0.732 · PR AUC: 0.334</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill bar-green" style="width: 73.2%"></div></div>
+              </div>
+              <div class="chart-row">
+                <div class="chart-label mono">
+                  <span>Target-Leakage Audit (Invalid Future Outcome)</span>
+                  <span>ROC AUC: 0.971 (Flagged as Leakage)</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill bar-warn" style="width: 97.1%"></div></div>
+              </div>
+            </div>
+
+            <div class="stat-pair">
+              <div class="stat-chip">
+                <strong class="mono">37.5%</strong>
+                <span>Missed visits captured in top 20% risk tier (1.9x lift)</span>
+              </div>
+              <div class="stat-chip">
+                <strong class="mono">0.334</strong>
+                <span>Test PR AUC (paired bootstrap validated vs 0.186 base)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              <div class="proj-top">
+                <span class="proj-cat mono">Graduate ML Project</span>
+              </div>
+              <h3>Alpha-Amylase Absorbance Regression</h3>
+              <p>Compared protein sequence encodings and physicochemical feature representations across 3,706 enzyme variants to predict absorbance values under a strictly isolated held-out test protocol.</p>
+              <div class="stat-pair" style="grid-template-columns:1fr; margin-top:18px;">
+                <div class="stat-chip">
+                  <strong class="mono">0.03084</strong>
+                  <span>Validation MAE with tuned Ridge Regression</span>
+                </div>
+                <div class="stat-chip">
+                  <strong class="mono">3,706</strong>
+                  <span>Enzyme variants benchmarked with strict test isolation</span>
+                </div>
+              </div>
+            </div>
+            <div class="tags mono" style="margin-top:18px;">
+              <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Ridge</span><span class="tag">Feature Engineering</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker mono">Experience</div>
+          <h2 class="sec-title">Career Timeline</h2>
+          <p class="sec-sub">Progressive track record across AI evaluation, production RAG engineering, full-stack web systems, and technical instruction.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="card tl-item">
+            <div>
+              <div class="tl-date mono">Nov 2026 - Dec 2026</div>
+              <div class="tl-org">G2i · Contract (Remote)</div>
+            </div>
+            <div>
+              <h3>Software Engineer, AI Agent Evaluation &amp; Benchmarks</h3>
+              <ul class="tl-bullets">
+                <li>Authored end-to-end coding benchmarks and multi-hour engineering tasks across Go and open-source codebases with reference solutions, technical specs, and adversarial test suites.</li>
+                <li>Built offline, isolated two-container Docker verification harnesses (<code>no-network</code>, unprivileged execution) with deterministic pass/fail gates and continuous partial-progress scoring.</li>
+                <li>Audited multi-step coding-agent trajectories and patches for race conditions, resource leaks, and API regressions; calibrated LLM-as-a-judge rules to reach 100% (5/5) alignment with expert verdicts.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card tl-item">
+            <div>
+              <div class="tl-date mono">2024 - Jun 2026</div>
+              <div class="tl-org">Menadevs Company</div>
+            </div>
+            <div>
+              <h3>AI &amp; Full-Stack Software Engineer</h3>
+              <ul class="tl-bullets">
+                <li>Built Python and FastAPI services for Retrieval-Augmented Generation (RAG) using embeddings, Pinecone, and ChromaDB with automated retrieval evaluation checks.</li>
+                <li>Developed responsive React interfaces (React Router v7, Emotion, Vite) for internal employee and project tracking systems.</li>
+                <li>Led the night-shift engineering team, overseeing code reviews, debugging escalations, and sprint delivery quality.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card tl-item">
+            <div>
+              <div class="tl-date mono">2023 - Sep 2026</div>
+              <div class="tl-org">Global AI Platforms · Freelance</div>
+            </div>
+            <div>
+              <h3>Freelance AI Evaluation &amp; Benchmark Specialist</h3>
+              <ul class="tl-bullets">
+                <li>Evaluated coding-agent workflows end to end from prompt and tool calls through final code patches, checking correctness, evidence alignment, and fix completeness.</li>
+                <li>Resolved rating disagreements against structured rubrics and built adversarial unit tests to surface subtle regressions; evaluated bilingual English and Arabic multimodal tasks.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card tl-item">
+            <div>
+              <div class="tl-date mono">2022 - 2024</div>
+              <div class="tl-org">ASAC / Luminus Technical University College</div>
+            </div>
+            <div>
+              <h3>Teaching Assistant, Software Engineering &amp; AI</h3>
+              <ul class="tl-bullets">
+                <li>Taught Java, relational databases, full-stack web development (HTML, CSS, JavaScript, React), Linux, and introductory AI; supervised full-stack and applied AI capstone projects.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card tl-item">
+            <div>
+              <div class="tl-date mono">2021 - 2022</div>
+              <div class="tl-org">Tamatem Games</div>
+            </div>
+            <div>
+              <h3>Software Engineer</h3>
+              <ul class="tl-bullets">
+                <li>Built full-stack web applications, internal operational dashboards, and backend APIs supporting live teams while optimizing database performance and service reliability.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Education/Certifications -->
+    <section id="skills">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker mono">Capabilities &amp; Credentials</div>
+          <h2 class="sec-title">Technical Stack, Education &amp; Certifications</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <div class="skill-group">
+              <div class="skill-group-title mono">Languages &amp; Frameworks</div>
+              <div class="tags mono">
+                <span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Go</span><span class="tag">Java</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">NestJS</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <div class="skill-group-title mono">AI Systems &amp; Evaluation</div>
+              <div class="tags mono">
+                <span class="tag">Agentic Benchmarks</span><span class="tag">Offline Docker Harnesses</span><span class="tag">Rubric Design</span><span class="tag">LLM-as-a-Judge</span><span class="tag">Trajectory Auditing</span><span class="tag">Hybrid RAG</span><span class="tag">Red Teaming</span><span class="tag">EN &amp; AR Eval</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <div class="skill-group-title mono">Data, DevOps &amp; Tooling</div>
+              <div class="tags mono">
+                <span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">Pinecone</span><span class="tag">ChromaDB</span><span class="tag">pytest</span><span class="tag">Jest</span><span class="tag">golangci-lint</span><span class="tag">Linux</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="skill-group-title mono" style="margin-bottom:10px;">Education</div>
+            <div class="cert-item">
+              <div>
+                <div class="cert-name">M.Sc. in Intelligent Systems Engineering</div>
+                <div class="cert-org">Princess Sumaya University for Technology (PSUT)</div>
+              </div>
+              <span class="cert-year mono">In Progress</span>
+            </div>
+            <div class="cert-item" style="margin-bottom:16px;">
+              <div>
+                <div class="cert-name">B.Sc. in Communications &amp; Software Engineering</div>
+                <div class="cert-org">Al-Balqa Applied University</div>
+              </div>
+              <span class="cert-year mono">Jordan</span>
+            </div>
+
+            <div class="skill-group-title mono" style="margin-bottom:6px;">Selected Certifications</div>
+            <div class="cert-item">
+              <div>
+                <div class="cert-name">Mastering LLM Evaluation: Build Reliable Scalable AI Systems</div>
+                <div class="cert-org">School of AI (Coursera)</div>
+              </div>
+              <span class="cert-year mono">Dec 2026</span>
+            </div>
+            <div class="cert-item">
+              <div>
+                <div class="cert-name">Machine Learning Foundations: A Case Study Approach</div>
+                <div class="cert-org">University of Washington (Coursera)</div>
+              </div>
+              <span class="cert-year mono">Dec 2026</span>
+            </div>
+            <div class="cert-item">
+              <div>
+                <div class="cert-name">AI Fundamentals &amp; Python for Data Science, AI &amp; Development</div>
+                <div class="cert-org">Google &amp; IBM (Coursera)</div>
+              </div>
+              <span class="cert-year mono">2024 - 2026</span>
+            </div>
+            <div class="cert-item">
+              <div>
+                <div class="cert-name">CCNA · TypeScript Certificate · JS Bootcamp (360 hrs)</div>
+                <div class="cert-org">Cisco · LTUC</div>
+              </div>
+              <span class="cert-year mono">2022 - 2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <div class="sec-kicker mono">Let's Connect</div>
+            <h2 class="sec-title" style="margin-bottom:6px;">Ready to contribute to your AI or engineering team.</h2>
+            <p class="sec-sub">Available for remote full-time and contract roles in AI Engineering, LLM Evaluation, and Full-Stack Development.</p>
+          </div>
+          <div class="contact-actions">
+            <button class="btn btn-primary" id="copyEmailBtn" type="button">Copy Email</button>
+            <a class="btn btn-secondary" href="mailto:tasneemmaq89@gmail.com">Send Email</a>
+            <a class="btn btn-secondary" href="./assets/cv/Tasnim_Makableh_CV_AI_Evaluation.pdf" download>AI Eval CV (PDF)</a>
+            <a class="btn btn-secondary" href="./assets/cv/Tasnim_Makableh_CV_Software_AI_Engineer.pdf" download>SWE / AI CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>Tasnim Ali Makableh · Amman, Jordan · Remote Worldwide</div>
+      <div class="mono">
+        <a href="https://github.com/engTasneemmaq" target="_blank" rel="noopener noreferrer" style="color:var(--text-muted); text-decoration:none; margin-right:14px;">GitHub</a>
+        <a href="https://www.linkedin.com/in/tasneem-maqableh/" target="_blank" rel="noopener noreferrer" style="color:var(--text-muted); text-decoration:none; margin-right:14px;">LinkedIn</a>
+        <a href="mailto:tasneemmaq89@gmail.com" style="color:var(--text-muted); text-decoration:none;">tasneemmaq89@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
 </html>
